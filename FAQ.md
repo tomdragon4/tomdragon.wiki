@@ -1,9 +1,9 @@
-**# Qu'est-ce que LatexDragon ?**
+** Qu'est-ce que LatexDragon ?**
 
 LatexDragon est un projet open source ayant pour but la création d'une application permettant la manipulation de formule mathématique sous la forme d'un jeu éducatif.
 
 
-**# Les objectifs du projet**
+**Les objectifs du projet**
 
 Le projet TomDragon a essentiellement pour objectif de reprendre le projet LatexDragon en
 remplaçant un parties de son backend par Tom afin de mieux gérer les formules et les
@@ -15,7 +15,7 @@ c’est que lorsque le serveur test sur une expression quels sont les règles ap
 aussi tester ces règles sur les variantes de l’expression. Par exemple si l’on teste sur a + b les
 règles applicables alors on doit aussi les tester sur b + a.
 
-**# Outils utilisé**
+**Outils utilisé**
 
 LatexDragon est divisé en 2 application, un serveur et un client.
 
