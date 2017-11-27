@@ -1,0 +1,1 @@
+[Manuel d'installation](https://github.com/huacayacauh/LatexDragon/wiki/Manuel-d'installation)
