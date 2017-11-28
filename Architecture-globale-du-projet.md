@@ -1,8 +1,8 @@
-** Description des cas d’utilisation de Tom:**
+**Description des cas d’utilisation de Tom:**
 
-**Action :** Evaluation et réduction des expressions
+Action : Evaluation et réduction des expressions
 
-**Description :** Le Back end Tom évalue les expressions qu’il reçoit puis applique les règles qui conviennent.
+Description : Le Back end Tom évalue les expressions qu’il reçoit puis applique les règles qui conviennent.
 
 [Architecture client serveur](https://github.com/huacayacauh/LatexDragon/wiki/Architecture-client-serveur)
 
