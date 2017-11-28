@@ -6,4 +6,4 @@
 
 Description des cas d’utilisation de Tom:
 
-![vv](https://drive.google.com/open?id=1z-61ebUYODK2FqfOcyBzPiQBT07yaBuo)
+![](https://drive.google.com/drive/folders/1XsZZxI_1qVFr0vLqGTdAcAJ2tGdmys-G?usp=sharing)
