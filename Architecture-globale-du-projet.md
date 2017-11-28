@@ -4,7 +4,7 @@
 
 [Architecture du client](https://github.com/huacayacauh/LatexDragon/wiki/Architecture-du-client)
 
-**# Description des cas d’utilisation de Tom:**
+** Description des cas d’utilisation de Tom:**
 
 **Action :** Evaluation et réduction des expressions
 
