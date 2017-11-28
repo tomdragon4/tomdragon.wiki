@@ -8,4 +8,4 @@
 
 [Backend](https://github.com/huacayacauh/LatexDragon/wiki/Backend)
 
-[TOM](https://github.com/huacayacauh/LatexDragon/wiki/TOM
+[TOM](https://github.com/huacayacauh/LatexDragon/wiki/TOM)
