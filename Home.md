@@ -9,3 +9,5 @@
 [Backend](https://github.com/huacayacauh/LatexDragon/wiki/Backend)
 
 [TOM](https://github.com/huacayacauh/LatexDragon/wiki/TOM)
+
+[Contact](https://github.com/tomdragon4/tomdragon/wiki/Contact)
