@@ -1,5 +1,5 @@
 
-[Avant Propos](https://github.com/tomdragon4/tomdragon/wiki/AvantPropos)
+[Avant Propos](https://github.com/tomdragon4/tomdragon/wiki/Avant-Propos)
 
 [Qu'est-ce que TomDragon ?](https://github.com/tomdragon4/tomdragon/wiki/FAQ)
 
